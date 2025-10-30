@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #3daabf;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 90%;
+  height: 90%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  display: flex;
+  overflow: hidden;
+}
+
+.login {
+  background-color: #53c7e0;
+  width: 25%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.titulo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hospital {
+  width: 40px;
+  height: 40px;
+}
+
+.centro {
+  font-size: 17px;
+  margin-top: 60px;
+}
+
+.dados {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.cadastro {
+  width: 75%;
+  height: 100%;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cadastro h4 {
+  font-size: 22px;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.conta {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.cadastro a {
+  color: rgb(19, 218, 249);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pessoais {
+  margin-top: 40px;
+  color: #0000006e;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.inp {
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.inp:focus {
+  border-color: #0acfdd;
+  box-shadow: 0 0 5px #0acfdd;
+}
+
+button:hover {
+  background-color: #06b1c6;
+}
+.informacoes {
+  width: 100%;
+  display: block;
+  margin-top: 15px;
+}
+.cadastracao {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+}
+
+.cadastracao form p {
+  margin-top: 12px;
+}
+.conta a {
+  margin-left: 10px;
+}
+
+.tel {
+  align-items: center;
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  text-decoration: none;
+  text-transform: none;
+}
+.telefone {
+  margin-top: 25px;
+  width: 50%;
+  text-decoration: none;
+}
+.labe {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  width: 25%;
+  gap: 5px;
+}
+
+.estado select {
+  background-color: #ffffff;
+  color: #000000;
+  width: 205px;
+  height: 40px;
+  text-align: center;
+}
+
+.conta a:hover {
+  text-decoration: underline;
+}
+
+.estado select:hover {
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.enviar {
+  width: 300px;
+  height: 40px;
+  background-color: #01bce7;
+  border: none;
+  font-size: 15px;
+  color: #ffffffc4;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+label {
+  color: #000000;
+}
+
+.estado select option:hover {
+  background-color: #000000;
+}
